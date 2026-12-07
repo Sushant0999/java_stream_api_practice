@@ -94,23 +94,23 @@ secondHighest.ifPresent(s ->
 
 ### 1. Employee Problems
 
-- [Find the **2nd highest salary** (worked example above).](employee_problem/Second_Highest_Salary)
-- [Find the **Nth highest salary**.](employee_problem/Nth_Highest_Salary)
-- [Find the highest-paid employee in each department.](employee_problem/Highest_Paid_Employee_By_Department)
-- [Find the top 3 highest-paid employees.](employee_problem/Top_3_Highest_Paid_Employee)
-- [Find the average salary of each department.](employee_problem/Average_Salary_Of_Department)
-- [Find the department with the highest average salary.](employee_problem/Department_With_Highest_Average_Salary)
-- [Count the employees in each department.](employee_problem/Employee_Count_By_Department)
-- [Find the department with the most employees.](employee_problem/Department_With_Most_Employee)
-- [Count male and female employees, and find the average salary of each gender.](employee_problem/Average_Salary_By_Gender)
-- [Find the youngest and the oldest employee.](employee_problem/Youngest_And_Oldest_Employee)
-- [Group employees by city and print their names.](employee_problem/Group_Employee_By_City)
-- [Print the distinct department names in sorted order.](employee_problem/Department_Name_Sorted)
-- [Find the total salary paid by each department.](employee_problem/Total_Salary_By_Department)
-- [Group employees by age range (20s, 30s, 40s).](employee_problem/Group_By_Age)
+- [Find the **2nd highest salary** (worked example above).](employee_problem/Second_Highest_Salary.java)
+- [Find the **Nth highest salary**.](employee_problem/Nth_Highest_Salary.java)
+- [Find the highest-paid employee in each department.](employee_problem/Highest_Paid_Employee_By_Department.java)
+- [Find the top 3 highest-paid employees.](employee_problem/Top_3_Highest_Paid_Employee.java)
+- [Find the average salary of each department.](employee_problem/Average_Salary_Of_Department.java)
+- [Find the department with the highest average salary.](employee_problem/Department_With_Highest_Average_Salary.java)
+- [Count the employees in each department.](employee_problem/Employee_Count_By_Department.java)
+- [Find the department with the most employees.](employee_problem/Department_With_Most_Employee.java)
+- [Count male and female employees, and find the average salary of each gender.](employee_problem/Average_Salary_By_Gender.java)
+- [Find the youngest and the oldest employee.](employee_problem/Youngest_And_Oldest_Employee.java)
+- [Group employees by city and print their names.](employee_problem/Group_Employee_By_City.java)
+- [Print the distinct department names in sorted order.](employee_problem/Department_Name_Sorted.java)
+- [Find the total salary paid by each department.](employee_problem/Total_Salary_By_Department.java)
+- [Group employees by age range (20s, 30s, 40s).](employee_problem/Group_By_Age.java)
 - [ ] Convert the list to a `Map<Integer, Employee>` (id to employee), handling duplicate ids.
 - [ ] Give a 10% raise to one department without changing the original list.
-- [Print all employee names as one comma-separated string.](employee_problem/Print_All_Employee_Name)
+- [Print all employee names as one comma-separated string.](employee_problem/Print_All_Employee_Name.java)
 
 ### 2. Student, Product, Order and Customer Problems
 
